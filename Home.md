@@ -1,0 +1,2 @@
+- [Server Queries](https://github.com/cemahseri/SteamQuery.NET/wiki/Server-Queries)
+- [Master Server Query Protocol](https://github.com/cemahseri/SteamQuery.NET/wiki/Master-Server-Query-Protocol)
