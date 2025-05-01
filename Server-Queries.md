@@ -41,7 +41,7 @@ using var server = new GameServer("127.0.0.1:27015");
 await server.PerformQueryAsync(SteamQueryA2SQuery.Information | SteamQueryA2SQuery.Rules);
 
 Console.WriteLine($"Server Name: {server.Information.ServerName}"); // Server Name: [TR] AnneTokatlayan Pro Public
-Console.WriteLine($"Players: {server.Players.Count}/{server.MaxPlayers}"); // Output will be like "Players: 0/31" because you did not perform the Players query.
+Console.WriteLine($"Players: {server.Players.Count}/{server.Information.MaxPlayers}"); // Output will be like "Players: 0/31" because you did not perform the Players query.
 Console.WriteLine($"Rule Count: {server.Rules.Count}"); // Rule Count: 420
 ```
 
